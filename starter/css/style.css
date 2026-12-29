@@ -173,6 +173,7 @@ main {
   background-color: #1d4ed8;
 }
 
+/* Điều chỉnh cách hiển thị các thẻ nội dung khi thu nhỏ màn hình (Mobile/Tablet) */
 @media (min-width: 768px) {
   .site-header {
     padding: 12px 32px;
